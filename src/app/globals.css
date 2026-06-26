@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-parchment: #FAFAF7;
+  --color-surface: #F0EDE6;
+  --color-ink-primary: #1A1A18;
+  --color-ink-secondary: #5C5850;
+  --color-ink-border: #D4CFC6;
+}
+
+.dark {
+  --color-parchment: #0F0F0D;
+  --color-surface: #1A1A17;
+  --color-ink-primary: #F0EDE6;
+  --color-ink-secondary: #9A9488;
+  --color-ink-border: #2E2D29;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-parchment);
+  color: var(--color-ink-primary);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overflow: hidden;
+  height: 100dvh;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink-primary);
+  outline-offset: 2px;
+}
+
+@media (pointer: fine) {
+  *, *::before, *::after {
+    cursor: none !important;
+  }
+}
+
+@keyframes fog-pulse-1 {
+  0%, 100% { opacity: 0.5; }
+  50%       { opacity: 0.72; }
+}
+
+@keyframes fog-pulse-2 {
+  0%, 100% { opacity: 0.3; }
+  50%       { opacity: 0.55; }
+}
+
+.fog-orb-1 {
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  border-radius: 9999px;
+  top: 5%;
+  left: -5%;
+  background: radial-gradient(circle, var(--color-surface) 0%, transparent 70%);
+  will-change: opacity;
+  animation: fog-pulse-1 8s ease-in-out infinite;
+}
+
+.fog-orb-2 {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 9999px;
+  bottom: 10%;
+  right: -5%;
+  background: radial-gradient(circle, var(--color-surface) 0%, transparent 70%);
+  will-change: opacity;
+  animation: fog-pulse-2 8s ease-in-out 4s infinite;
+}
+
+@media (max-width: 767px) {
+  .fog-orb-1 {
+    width: 320px;
+    height: 320px;
+  }
+
+  .fog-orb-2 {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
