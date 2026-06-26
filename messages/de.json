@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über mich",
+    "research": "Forschung",
+    "contact": "Kontakt",
+    "open_menu": "Menü öffnen",
+    "close_menu": "Menü schließen"
+  },
+  "hero": {
+    "title": "Software-Ingenieur",
+    "tagline": "Komplexe Ideen in elegante technologische Lösungen umwandeln",
+    "metric_years": "Jahre Erfahrung",
+    "metric_projects": "Abgeschlossene Projekte",
+    "metric_technologies": "Beherrschte Technologien",
+    "cta_work": "CV ansehen",
+    "cta_contact": "Kontakt aufnehmen",
+    "scroll_hint": "Scrollen zum Entdecken"
+  },
+  "about": {
+    "section_title": "Über mich",
+    "mission_title": "Mission",
+    "mission_body": "Softwaresysteme zu schaffen, die in ihrer Architektur so elegant wie in ihrer Funktion leistungsstark sind. Jede Codezeile ist eine Entscheidung — getroffen mit Absicht, Präzision und Handwerkskunst.",
+    "philosophy_title": "Philosophie",
+    "philosophy_items": [
+      "Einfachheit ist die höchste Form der Raffinesse",
+      "Systeme sollten verständlich gestaltet sein",
+      "Leistung und Schönheit sind keine Gegensätze"
+    ],
+    "specialization_title": "Spezialisierungen",
+    "spec_backend": "Backend-Systeme",
+    "spec_backend_desc": "Skalierbare, resiliente serverseitige Architektur",
+    "spec_cloud": "Cloud-Architektur",
+    "spec_cloud_desc": "Infrastruktur für Zuverlässigkeit konzipiert",
+    "spec_api": "API-Design",
+    "spec_api_desc": "Klare Verträge, durchdachte Schnittstellen",
+    "spec_performance": "Performance",
+    "spec_performance_desc": "Auf jeder Ebene optimierte Systeme",
+    "spec_security": "Sicherheit",
+    "spec_security_desc": "Sicherheit durch Design, nicht nachträglich",
+    "spec_oss": "Open Source",
+    "spec_oss_desc": "Beitrag zum gemeinsamen Code-Pool"
+  },
+  "research": {
+    "section_title": "Forschung & Arbeit",
+    "view_project": "Projekt ansehen",
+    "download_pdf": "PDF herunterladen",
+    "pdf_unavailable": "PDF noch nicht verfügbar",
+    "github_repo": "GitHub-Repository",
+    "repo_unavailable": "Repository noch nicht verfügbar",
+    "close": "Schließen"
+  },
+  "contact": {
+    "section_title": "Kontakt",
+    "form_name": "Name",
+    "form_email": "E-Mail",
+    "form_message": "Nachricht",
+    "form_submit": "Nachricht senden",
+    "form_sending": "Wird gesendet…",
+    "form_success": "Nachricht gesendet. Ich antworte in Kürze.",
+    "form_error": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+    "availability": "Für Projekte verfügbar",
+    "available": "Verfügbar",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "cv": {
+    "section_title": "Lebenslauf",
+    "download": "Lebenslauf herunterladen",
+    "format": "PDF — Lebenslauf",
+    "updated": "Aktualisiert 2024",
+    "close": "Schließen",
+    "pdf_button": "PDF",
+    "section_experience": "Berufserfahrung",
+    "section_skills": "Technische Fähigkeiten",
+    "section_education": "Ausbildung",
+    "section_languages": "Sprachen",
+    "bio": "Backend-Entwickler mit mehr als 3 Jahren Erfahrung in Java, Python, Spring Boot und verteilten Systemen. Spezialisiert auf resiliente Microservices, skalierbare REST-APIs und Cloud-Infrastruktur auf AWS, mit nachgewiesener Erfolgsbilanz in hochverfügbaren Finanzumgebungen.",
+    "experience_list": [
+      {
+        "company": "VASS Consultoría de sistemas Colombia S.A.S.",
+        "role": "Integration & Process",
+        "location": "Medellín, Kolumbien",
+        "period": "Okt 2025 – Gegenwart",
+        "bullets": [
+          "Migration und Automatisierung von Geschäftsprozessen von Bizagi nach Appian für Bancolombia.",
+          "Neugestaltung und Automatisierung von Hypotheken-Workflows zur Verbesserung der betrieblichen Effizienz.",
+          "Erhebung, Analyse und Dokumentation funktionaler und technischer Anforderungen.",
+          "Prüfung und Validierung von User Stories, Geschäftsregeln und Akzeptanzkriterien.",
+          "BPM-Prozessmodellierung und -dokumentation in Bizagi für den Übergang zu Appian.",
+          "Zusammenarbeit mit technischen und funktionalen Teams zur Optimierung von Workflows.",
+          "Funktionstests, Validierung und Support migrierter Prozesse.",
+          "Agile Methoden: Verfeinerung und Koordination zwischen Geschäfts- und Technologieteams."
+        ]
+      },
+      {
+        "company": "Protección S.A.",
+        "role": "Full-Stack-Entwicklung",
+        "location": "Medellín, Kolumbien",
+        "period": "Jan 2025 – Jul 2025",
+        "bullets": [
+          "Resiliente Microservices in Java 8, Spring Boot und WebFlux mit >99,9% Verfügbarkeit.",
+          "AWS-Deployments mit >80% Reduktion der Bereitstellungszeiten durch Jenkins CI/CD und IaC.",
+          "Produktions-Troubleshooting mit CloudWatch und verteilten Logs.",
+          "Integration mit AWS SNS/SQS und WebClient unter Jano-Kontrollen mit Resilienzmustern.",
+          "Verteilter Cache mit Redis, Verbesserung der Abfrageleistung um 30%.",
+          "Unit-Tests mit >80% Abdeckung und Mutation-Testing in sensiblen Umgebungen.",
+          "15% Reduktion der Betriebskosten durch Automatisierung mit Power Apps."
+        ]
+      },
+      {
+        "company": "ArriendoFinca",
+        "role": "Full-Stack-Entwicklung",
+        "location": "Medellín, Kolumbien",
+        "period": "Jan 2023 – Dez 2024",
+        "bullets": [
+          "Tourismus-Buchungsplattform in PHP und Java mit >5.000 Transaktionen im ersten Jahr.",
+          "RESTful-APIs mit MySQL, Verbesserung der Antwortgeschwindigkeit um 40%.",
+          "Interaktive Dashboards mit Schlüsselindikatoren für operative Entscheidungen.",
+          "Unit-Tests in PHPUnit, Steigerung der Stabilität um 25%.",
+          "Linux (Ubuntu) Deployments mit Apache, SSL und fail2ban."
+        ]
+      }
+    ],
+    "skills_list": [
+      { "label": "Sprachen", "value": "Java (3+ Jahre), Python, PHP, Go (Grundkenntnisse), JavaScript / TypeScript" },
+      { "label": "Frameworks", "value": "Spring Boot, WebFlux, Flask, Angular, Power Apps, Appian" },
+      { "label": "Cloud & DevOps", "value": "AWS (CloudWatch, SNS, SQS), Jenkins CI/CD, IaC, Docker, Linux" },
+      { "label": "Verteilte Systeme", "value": "Microservices, Redis, REST-APIs, WebClient, Resilienzmuster" },
+      { "label": "Datenbanken", "value": "MySQL, Redis; skalierbare Datenmodellierung" },
+      { "label": "BPM & Prozesse", "value": "Bizagi, Appian, Prozessmodellierung und -dokumentation" },
+      { "label": "Qualität", "value": "JUnit, PHPUnit, Mutation-Testing, >80% Testabdeckung" }
+    ],
+    "education_list": [
+      {
+        "degree": "Technologe für Softwareentwicklung",
+        "institution": "Institución Universitaria Pascual Bravo (IUPB)",
+        "location": "Medellín, Kolumbien",
+        "period": "2025"
+      },
+      {
+        "degree": "KI- und Datenanalyse-Trainer",
+        "institution": "Guayer + IBM",
+        "location": "Medellín, Kolumbien",
+        "period": "Jan 2024 – Jan 2026",
+        "description": "Ausbildung in Datenanalyse, Visualisierung und angewandter KI. Big Data, Business Intelligence und technischer Wissenstransfer."
+      }
+    ],
+    "languages_list": [
+      { "lang": "Spanisch", "level": "Muttersprache" },
+      { "lang": "Englisch", "level": "Mittelstufe (B1)" },
+      { "lang": "Italienisch", "level": "Grundkenntnisse (A2)" }
+    ]
+  },
+  "not_found": {
+    "label": "SEITE NICHT GEFUNDEN",
+    "description": "Der Pfad, dem du gefolgt bist, hat sich im Nebel aufgelöst. Die Seite wurde möglicherweise verschoben, entfernt oder hat nie existiert.",
+    "return_home": "← ZURÜCK ZUR STARTSEITE"
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten"
+  }
+}
