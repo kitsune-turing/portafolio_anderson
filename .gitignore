@@ -8,3 +8,4 @@ dist/
 next-env.d.ts
 .claude/
 CALUDE.md
+docs/
