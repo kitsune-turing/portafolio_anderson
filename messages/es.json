@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "research": "Investigación",
+    "contact": "Contacto",
+    "open_menu": "Abrir menú",
+    "close_menu": "Cerrar menú"
+  },
+  "hero": {
+    "title": "Ingeniero de Software",
+    "tagline": "Transformando ideas complejas en soluciones tecnológicas elegantes",
+    "metric_years": "Años de experiencia",
+    "metric_projects": "Proyectos entregados",
+    "metric_technologies": "Tecnologías dominadas",
+    "cta_work": "Ver CV",
+    "cta_contact": "Contactar",
+    "scroll_hint": "Desplazar para explorar"
+  },
+  "about": {
+    "section_title": "Sobre mí",
+    "mission_title": "Misión",
+    "mission_body": "Construir sistemas de software tan elegantes en su arquitectura como poderosos en su función. Cada línea de código es una decisión — tomada con intención, precisión y oficio.",
+    "philosophy_title": "Filosofía",
+    "philosophy_items": [
+      "La simplicidad es la máxima sofisticación",
+      "Los sistemas deben diseñarse para ser comprendidos",
+      "El rendimiento y la belleza no son opuestos"
+    ],
+    "specialization_title": "Especializaciones",
+    "spec_backend": "Sistemas Backend",
+    "spec_backend_desc": "Arquitectura de servidor escalable y resiliente",
+    "spec_cloud": "Arquitectura Cloud",
+    "spec_cloud_desc": "Infraestructura diseñada para la fiabilidad",
+    "spec_api": "Diseño de API",
+    "spec_api_desc": "Contratos claros, interfaces bien pensadas",
+    "spec_performance": "Rendimiento",
+    "spec_performance_desc": "Sistemas optimizados en cada capa",
+    "spec_security": "Seguridad",
+    "spec_security_desc": "Seguro por diseño, no como ocurrencia tardía",
+    "spec_oss": "Open Source",
+    "spec_oss_desc": "Contribuyendo al bien común del código"
+  },
+  "research": {
+    "section_title": "Investigación y Trabajo",
+    "view_project": "Ver proyecto",
+    "download_pdf": "Descargar PDF",
+    "pdf_unavailable": "PDF aún no disponible",
+    "github_repo": "Repositorio de GitHub",
+    "repo_unavailable": "Repositorio aún no disponible",
+    "close": "Cerrar"
+  },
+  "contact": {
+    "section_title": "Contacto",
+    "form_name": "Nombre",
+    "form_email": "Correo electrónico",
+    "form_message": "Mensaje",
+    "form_submit": "Enviar Mensaje",
+    "form_sending": "Enviando…",
+    "form_success": "Mensaje enviado. Responderé en breve.",
+    "form_error": "Algo salió mal. Por favor intenta de nuevo.",
+    "availability": "Disponible para proyectos",
+    "available": "Disponible",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "cv": {
+    "section_title": "Currículum Vitae",
+    "download": "Descargar CV",
+    "format": "PDF — Currículum Vitae",
+    "updated": "Actualizado 2024",
+    "close": "Cerrar",
+    "pdf_button": "PDF",
+    "section_experience": "Experiencia Profesional",
+    "section_skills": "Habilidades Técnicas",
+    "section_education": "Educación",
+    "section_languages": "Idiomas",
+    "bio": "Desarrollador backend con más de 3 años de experiencia en Java, Python, Spring Boot y sistemas distribuidos. Especializado en microservicios resilientes, APIs REST escalables e infraestructura cloud en AWS, con historial comprobado en entornos financieros de alta disponibilidad.",
+    "experience_list": [
+      {
+        "company": "VASS Consultoría de sistemas Colombia S.A.S.",
+        "role": "Integration & Process",
+        "location": "Medellín, Colombia",
+        "period": "Oct 2025 – Presente",
+        "bullets": [
+          "Migración y automatización de procesos de negocio de Bizagi a Appian para Bancolombia.",
+          "Rediseño y automatización de flujos hipotecarios, mejorando la eficiencia operativa.",
+          "Levantamiento, análisis y documentación de requerimientos funcionales y técnicos.",
+          "Revisión y validación de historias de usuario, reglas de negocio y criterios de aceptación.",
+          "Modelado y documentación de procesos BPM en Bizagi para transición a Appian.",
+          "Colaboración con equipos técnicos y funcionales para optimizar flujos de trabajo.",
+          "Pruebas funcionales, validación y soporte de procesos migrados.",
+          "Metodologías ágiles: refinamiento y coordinación entre equipos de negocio y tecnología."
+        ]
+      },
+      {
+        "company": "Protección S.A.",
+        "role": "Desarrollo Full-Stack",
+        "location": "Medellín, Colombia",
+        "period": "Ene 2025 – Jul 2025",
+        "bullets": [
+          "Microservicios resilientes en Java 8, Spring Boot y WebFlux con disponibilidad >99.9%.",
+          "Despliegues en AWS reduciendo tiempos >80% mediante CI/CD con Jenkins e IaC.",
+          "Troubleshooting en producción con CloudWatch y logs distribuidos.",
+          "Integración con AWS SNS/SQS y WebClient bajo controles Jano con patrones de resiliencia.",
+          "Caché distribuido con Redis, mejorando rendimiento de consultas en 30%.",
+          "Pruebas unitarias con cobertura >80% y mutation testing en entornos sensibles.",
+          "Reducción de costos operativos en 15% mediante automatización con Power Apps."
+        ]
+      },
+      {
+        "company": "ArriendoFinca",
+        "role": "Desarrollo Full-Stack",
+        "location": "Medellín, Colombia",
+        "period": "Ene 2023 – Dic 2024",
+        "bullets": [
+          "Plataforma de reservas turísticas en PHP y Java con >5.000 transacciones en el primer año.",
+          "APIs RESTful con MySQL mejorando velocidad de respuesta en 40%.",
+          "Dashboards interactivos con indicadores clave para toma de decisiones operativas.",
+          "Pruebas unitarias en PHPUnit elevando la estabilidad en 25%.",
+          "Despliegues en Linux (Ubuntu) con Apache, SSL y fail2ban."
+        ]
+      }
+    ],
+    "skills_list": [
+      { "label": "Lenguajes", "value": "Java (3+ años), Python, PHP, Go (básico), JavaScript / TypeScript" },
+      { "label": "Frameworks", "value": "Spring Boot, WebFlux, Flask, Angular, Power Apps, Appian" },
+      { "label": "Cloud & DevOps", "value": "AWS (CloudWatch, SNS, SQS), Jenkins CI/CD, IaC, Docker, Linux" },
+      { "label": "Sistemas Distribuidos", "value": "Microservicios, Redis, APIs REST, WebClient, patrones de resiliencia" },
+      { "label": "Bases de Datos", "value": "MySQL, Redis; modelado de datos escalables" },
+      { "label": "BPM & Procesos", "value": "Bizagi, Appian, modelado y documentación de procesos" },
+      { "label": "Calidad", "value": "JUnit, PHPUnit, mutation testing, cobertura >80%" }
+    ],
+    "education_list": [
+      {
+        "degree": "Tecnólogo en Desarrollo de Software",
+        "institution": "Institución Universitaria Pascual Bravo (IUPB)",
+        "location": "Medellín, Colombia",
+        "period": "2025"
+      },
+      {
+        "degree": "Trainer en IA y Análisis de Datos",
+        "institution": "Guayer + IBM",
+        "location": "Medellín, Colombia",
+        "period": "Ene 2024 – Ene 2026",
+        "description": "Formación en análisis de datos, visualización e IA aplicada. Big Data, Business Intelligence y transferencia de conocimiento técnico."
+      }
+    ],
+    "languages_list": [
+      { "lang": "Español", "level": "Nativo" },
+      { "lang": "Inglés", "level": "Intermedio (B1)" },
+      { "lang": "Italiano", "level": "Básico (A2)" }
+    ]
+  },
+  "not_found": {
+    "label": "PÁGINA NO ENCONTRADA",
+    "description": "El camino que seguiste se ha disuelto en la niebla. La página puede haberse movido, eliminado o nunca haber existido.",
+    "return_home": "← VOLVER AL INICIO"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados"
+  }
+}

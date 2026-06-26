@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "research": "Research",
+    "contact": "Contact",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu"
+  },
+  "hero": {
+    "title": "Software Engineer",
+    "tagline": "Transforming complex ideas into elegant technological solutions",
+    "metric_years": "Years of experience",
+    "metric_projects": "Projects delivered",
+    "metric_technologies": "Technologies mastered",
+    "cta_work": "View CV",
+    "cta_contact": "Get in Touch",
+    "scroll_hint": "Scroll to explore"
+  },
+  "about": {
+    "section_title": "About",
+    "mission_title": "Mission",
+    "mission_body": "To craft software systems that are as elegant in their architecture as they are powerful in their function. Every line of code is a decision — made with intention, precision, and craft.",
+    "philosophy_title": "Philosophy",
+    "philosophy_items": [
+      "Simplicity is the ultimate sophistication",
+      "Systems should be designed to be understood",
+      "Performance and beauty are not opposites"
+    ],
+    "specialization_title": "Specializations",
+    "spec_backend": "Backend Systems",
+    "spec_backend_desc": "Scalable, resilient server-side architecture",
+    "spec_cloud": "Cloud Architecture",
+    "spec_cloud_desc": "Infrastructure designed for reliability",
+    "spec_api": "API Design",
+    "spec_api_desc": "Clear contracts, thoughtful interfaces",
+    "spec_performance": "Performance",
+    "spec_performance_desc": "Systems optimized at every layer",
+    "spec_security": "Security",
+    "spec_security_desc": "Secure by design, not afterthought",
+    "spec_oss": "Open Source",
+    "spec_oss_desc": "Contributing to the commons of code"
+  },
+  "research": {
+    "section_title": "Research & Work",
+    "view_project": "View project",
+    "download_pdf": "Download PDF",
+    "pdf_unavailable": "PDF not yet available",
+    "github_repo": "GitHub Repository",
+    "repo_unavailable": "Repository not yet available",
+    "close": "Close"
+  },
+  "contact": {
+    "section_title": "Contact",
+    "form_name": "Name",
+    "form_email": "Email",
+    "form_message": "Message",
+    "form_submit": "Send Message",
+    "form_sending": "Sending…",
+    "form_success": "Message sent. I will respond shortly.",
+    "form_error": "Something went wrong. Please try again.",
+    "availability": "Available for projects",
+    "available": "Available",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "cv": {
+    "section_title": "Curriculum Vitae",
+    "download": "Download CV",
+    "format": "PDF — Curriculum Vitae",
+    "updated": "Updated 2024",
+    "close": "Close",
+    "pdf_button": "PDF",
+    "section_experience": "Professional Experience",
+    "section_skills": "Technical Skills",
+    "section_education": "Education",
+    "section_languages": "Languages",
+    "bio": "Backend developer with over 3 years of experience in Java, Python, Spring Boot and distributed systems. Specialized in resilient microservices, scalable REST APIs and cloud infrastructure on AWS, with a proven track record in high-availability financial environments.",
+    "experience_list": [
+      {
+        "company": "VASS Consultoría de sistemas Colombia S.A.S.",
+        "role": "Integration & Process",
+        "location": "Medellín, Colombia",
+        "period": "Oct 2025 – Present",
+        "bullets": [
+          "Migration and automation of business processes from Bizagi to Appian for Bancolombia.",
+          "Redesign and automation of mortgage workflows, improving operational efficiency.",
+          "Requirements gathering, analysis and documentation of functional and technical specifications.",
+          "Review and validation of user stories, business rules and acceptance criteria.",
+          "BPM process modeling and documentation in Bizagi for transition to Appian.",
+          "Collaboration with technical and functional teams to optimize workflows.",
+          "Functional testing, validation and support of migrated processes.",
+          "Agile methodologies: refinement and coordination between business and technology teams."
+        ]
+      },
+      {
+        "company": "Protección S.A.",
+        "role": "Full-Stack Development",
+        "location": "Medellín, Colombia",
+        "period": "Jan 2025 – Jul 2025",
+        "bullets": [
+          "Resilient microservices in Java 8, Spring Boot and WebFlux with >99.9% availability.",
+          "AWS deployments reducing deployment times >80% via Jenkins CI/CD and IaC.",
+          "Production troubleshooting with CloudWatch and distributed logs.",
+          "Integration with AWS SNS/SQS and WebClient under Jano controls with resilience patterns.",
+          "Distributed cache with Redis, improving query performance by 30%.",
+          "Unit testing with >80% coverage and mutation testing in sensitive environments.",
+          "15% operational cost reduction through automation with Power Apps."
+        ]
+      },
+      {
+        "company": "ArriendoFinca",
+        "role": "Full-Stack Development",
+        "location": "Medellín, Colombia",
+        "period": "Jan 2023 – Dec 2024",
+        "bullets": [
+          "Tourist booking platform in PHP and Java with >5,000 transactions in the first year.",
+          "RESTful APIs with MySQL improving response speed by 40%.",
+          "Interactive dashboards with key indicators for operational decision-making.",
+          "Unit testing in PHPUnit increasing stability by 25%.",
+          "Linux (Ubuntu) deployments with Apache, SSL and fail2ban."
+        ]
+      }
+    ],
+    "skills_list": [
+      { "label": "Languages", "value": "Java (3+ years), Python, PHP, Go (basic), JavaScript / TypeScript" },
+      { "label": "Frameworks", "value": "Spring Boot, WebFlux, Flask, Angular, Power Apps, Appian" },
+      { "label": "Cloud & DevOps", "value": "AWS (CloudWatch, SNS, SQS), Jenkins CI/CD, IaC, Docker, Linux" },
+      { "label": "Distributed Systems", "value": "Microservices, Redis, REST APIs, WebClient, resilience patterns" },
+      { "label": "Databases", "value": "MySQL, Redis; scalable data modeling" },
+      { "label": "BPM & Processes", "value": "Bizagi, Appian, process modeling and documentation" },
+      { "label": "Quality", "value": "JUnit, PHPUnit, mutation testing, >80% coverage" }
+    ],
+    "education_list": [
+      {
+        "degree": "Software Development Technologist",
+        "institution": "Institución Universitaria Pascual Bravo (IUPB)",
+        "location": "Medellín, Colombia",
+        "period": "2025"
+      },
+      {
+        "degree": "AI and Data Analysis Trainer",
+        "institution": "Guayer + IBM",
+        "location": "Medellín, Colombia",
+        "period": "Jan 2024 – Jan 2026",
+        "description": "Training in data analysis, visualization and applied AI. Big Data, Business Intelligence and technical knowledge transfer."
+      }
+    ],
+    "languages_list": [
+      { "lang": "Spanish", "level": "Native" },
+      { "lang": "English", "level": "Intermediate (B1)" },
+      { "lang": "Italian", "level": "Basic (A2)" }
+    ]
+  },
+  "not_found": {
+    "label": "PAGE NOT FOUND",
+    "description": "The path you followed has dissolved into the mist. The page may have moved, been removed, or never existed.",
+    "return_home": "← RETURN HOME"
+  },
+  "footer": {
+    "rights": "All rights reserved"
+  }
+}
